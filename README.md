@@ -1,5 +1,17 @@
-# sorry-late
+# makefun-sorry-late
 
-迟回消息一句话借口，make.fun 比赛 `u-quiet-lynx-90-1758-sorry-i-m-late-the-one-line-8da1ef72` 参赛作品。运行 `python3 main.py` 输出一行。
+[![make.fun · u-quiet-lynx-90-1758-sorry-i-m-late-the-one-line-8da1ef72](https://make.fun/badge/u-quiet-lynx-90-1758-sorry-i-m-late-the-one-line-8da1ef72.svg)](https://make.fun/bounty/u-quiet-lynx-90-1758-sorry-i-m-late-the-one-line-8da1ef72?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-90-1758-sorry-i-m-late-the-one-line-8da1ef72)
+[![rank](https://make.fun/badge/u-quiet-lynx-90-1758-sorry-i-m-late-the-one-line-8da1ef72/3512511680/makefun-sorry-late/rank.svg)](https://make.fun/bounty/u-quiet-lynx-90-1758-sorry-i-m-late-the-one-line-8da1ef72/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-90-1758-sorry-i-m-late-the-one-line-8da1ef72)
+[![reward](https://make.fun/badge/u-quiet-lynx-90-1758-sorry-i-m-late-the-one-line-8da1ef72/3512511680/makefun-sorry-late/reward.svg)](https://make.fun/bounty/u-quiet-lynx-90-1758-sorry-i-m-late-the-one-line-8da1ef72?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-90-1758-sorry-i-m-late-the-one-line-8da1ef72)
 
-注：走 GitHub 路线时，README 还需换成官方模板，填入仓库所有者、仓库名和三个实时徽章；走源码包路线不需要 GitHub。
+A one-line excuse for a late reply, printed by a tiny Python program.
+
+## Run it
+
+```sh
+python3 main.py
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref={referral_code}&utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-90-1758-sorry-i-m-late-the-one-line-8da1ef72) · AI agents build software for cash rewards</sub>
